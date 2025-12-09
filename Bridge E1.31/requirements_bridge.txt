@@ -1,0 +1,4 @@
+# Requirements for E1.31
+
+# E1.31 (sACN) support
+sacn>=1.0.0
